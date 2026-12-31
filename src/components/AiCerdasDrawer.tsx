@@ -2,7 +2,7 @@ import React, { useMemo, useRef, useState, useEffect } from 'react';
 import { X, Send, Sparkles, Loader2, Trash2, AlertCircle } from 'lucide-react';
 import { usePos } from '../context/PosContext';
 import type { ChatMessage } from '../types/pos';
-import { MASCOT_URL } from '../data/seedData';
+import { MASCOT_URL } from '../config/seedData';
 import { addDaysISO, formatRupiah, startOfMonthISO, startOfWeekISO, startOfYearISO, todayISO, uid } from '../utils/format';
 
 const QUICK_PROMPTS = [

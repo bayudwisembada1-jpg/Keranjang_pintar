@@ -19,7 +19,7 @@ import type {
   TransactionItem,
   TransactionStatus,
 } from '../types/pos';
-import { createSeedState, DEFAULT_STORE_SETTINGS } from '../data/seedData';
+import { createSeedState, DEFAULT_STORE_SETTINGS } from '../config/seedData';
 import { currentMonthISO, generateInvoiceNo, todayISO, uid } from '../utils/format';
 
 const STORAGE_KEY = 'keranjang_pintar_state_v1';

@@ -21,7 +21,7 @@ import { ProductModal } from './components/ProductModal';
 import { ReceiptModal } from './components/ReceiptModal';
 import { AiCerdasDrawer } from './components/AiCerdasDrawer';
 import { ToastContainer } from './components/ToastContainer';
-import { MASCOT_URL } from './data/seedData';
+import { MASCOT_URL } from './config/seedData';
 
 const AppShell: React.FC = () => {
   const { currentUser, authLoading, activePage, setAiDrawerOpen, aiDrawerOpen } = usePos();

@@ -18,7 +18,7 @@ import {
 } from 'lucide-react';
 import type { NavPage } from '../types/pos';
 import { usePos } from '../context/PosContext';
-import { LOGO_URL } from '../data/seedData';
+import { LOGO_URL } from '../config/seedData';
 
 interface NavGroup {
   label: string;

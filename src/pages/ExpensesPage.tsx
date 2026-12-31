@@ -1,7 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { Plus, Trash2, Pencil, FileSpreadsheet, Lock } from 'lucide-react';
 import { usePos } from '../context/PosContext';
-import { EXPENSE_CATEGORIES } from '../data/seedData';
+import { EXPENSE_CATEGORIES } from '../config/seedData';
 import type { Expense, ExpenseCategory } from '../types/pos';
 import { exportToExcel, formatDateLongID, formatRupiah, todayISO } from '../utils/format';
 

@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Printer, X, CheckCircle2, Download } from 'lucide-react';
 import { usePos } from '../context/PosContext';
-import { LOGO_URL } from '../data/seedData';
+import { LOGO_URL } from '../config/seedData';
 import {
   formatDateLongID,
   formatPaymentMethodLabel,

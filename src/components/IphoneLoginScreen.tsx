@@ -14,7 +14,7 @@ import {
   Zap,
 } from 'lucide-react';
 import { usePos } from '../context/PosContext';
-import { LOGO_URL } from '../data/seedData';
+import { LOGO_URL } from '../config/seedData';
 
 const LAST_TAB_KEY = 'keranjang_pintar_last_tab';
 const LAST_USER_KEY = 'keranjang_pintar_last_username';
