@@ -1,0 +1,6 @@
+{
+  "name": "SMART POS – Keranjang Pintar",
+  "description": "Sistem kasir digital (POS), manajemen stok, laporan laba rugi, dan asisten analisis bisnis AI Cerdas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
